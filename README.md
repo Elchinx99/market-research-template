@@ -1,7 +1,13 @@
 # market-research-template
 A modular AI for Marketing skill for evidence-based market research, marketing experiments, creative workflows, and AI agent evaluation.
 
-## Start here
+## Div Academy assignment · Personal SWOT Coach
+
+[Open the assignment](skills/personal-swot-coach/README.md) · [View SKILL.md](skills/personal-swot-coach/SKILL.md)
+
+A standalone coaching skill that translates personal SWOT insights into one weekly priority, a time budget and a review decision. Includes a worked example and five evaluation scenarios.
+
+## Market research · Start here
 
 [Read the project SWOT and worked example in Azerbaijani](examples/skill-swot.md)
 
